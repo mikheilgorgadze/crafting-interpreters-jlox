@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>name</key>
+    <string>Lox</string>
+    <key>scopeName</key>
+    <string>source.lox</string>
+    <key>fileTypes</key>
+    <array>
+        <string>lox</string>
+    </array>
+    <key>patterns</key>
+    <array>
+
+        <!-- Comments -->
+        <dict>
+            <key>name</key>
+            <string>comment.line.double-slash.lox</string>
+            <key>match</key>
+            <string>//.*$</string>
+        </dict>
+
+        <!-- Strings -->
+        <dict>
+            <key>name</key>
+            <string>string.quoted.double.lox</string>
+            <key>begin</key>
+            <string>"</string>
+            <key>end</key>
+            <string>"</string>
+        </dict>
+
+        <!-- Numbers -->
+        <dict>
+            <key>name</key>
+            <string>constant.numeric.lox</string>
+            <key>match</key>
+            <string>\b[0-9]+(\.[0-9]+)?\b</string>
+        </dict>
+
+        <!-- Keywords -->
+        <dict>
+            <key>name</key>
+            <string>keyword.control.lox</string>
+            <key>match</key>
+            <string>\b(if|else|for|while|return|class|super|this|break)\b</string>
+        </dict>
+
+        <!-- Declaration keywords -->
+        <dict>
+            <key>name</key>
+            <string>keyword.declaration.lox</string>
+            <key>match</key>
+            <string>\b(var|fun)\b</string>
+        </dict>
+
+        <!-- Print -->
+        <dict>
+            <key>name</key>
+            <string>keyword.other.lox</string>
+            <key>match</key>
+            <string>\b(print)\b</string>
+        </dict>
+
+        <!-- Boolean and nil literals -->
+        <dict>
+            <key>name</key>
+            <string>constant.language.lox</string>
+            <key>match</key>
+            <string>\b(true|false|nil)\b</string>
+        </dict>
+
+        <!-- Operators -->
+        <dict>
+            <key>name</key>
+            <string>keyword.operator.lox</string>
+            <key>match</key>
+            <string>(==|!=|&lt;=|&gt;=|&lt;|&gt;|!|and|or|=|\+|-|\*|/)</string>
+        </dict>
+
+        <!-- Function/class names -->
+        <dict>
+            <key>name</key>
+            <string>entity.name.function.lox</string>
+            <key>match</key>
+            <string>\b([a-zA-Z_][a-zA-Z0-9_]*)\s*(?=\()</string>
+        </dict>
+
+    </array>
+    <key>uuid</key>
+    <string>a1b2c3d4-e5f6-7890-abcd-ef1234567890</string>
+</dict>
+</plist>

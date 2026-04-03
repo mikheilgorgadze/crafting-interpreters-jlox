@@ -1,0 +1,17 @@
+fun do_something(fn) {
+    print fn();
+}
+
+{
+    var a = 10;
+    a = 20;
+    print a;
+}
+
+do_something(fun () {
+    return "something";
+});
+
+do_something(fun () {
+    return "hello";
+});
